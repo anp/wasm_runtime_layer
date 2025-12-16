@@ -1,0 +1,9 @@
+[package]
+name = "verify_no_std"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+wasm_runtime_layer = { path = "..", default-features = false }
+wasmi_runtime_layer = { path = "../backends/wasmi_runtime_layer", default-features = false }
