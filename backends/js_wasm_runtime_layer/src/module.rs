@@ -5,8 +5,8 @@ use alloc::{
     vec::Vec,
 };
 
-use fxhash::FxHashMap;
 use js_sys::{Uint8Array, WebAssembly};
+use rustc_hash::FxHashMap;
 use wasm_runtime_layer::{
     backend::WasmModule, ExportType, ExternType, FuncType, GlobalType, ImportType, MemoryType,
     TableType, ValueType,

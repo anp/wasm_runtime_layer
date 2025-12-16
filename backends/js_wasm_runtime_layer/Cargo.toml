@@ -11,8 +11,8 @@ WebAssembly runtime compatibility interface implementation for your web browser'
 
 [dependencies]
 anyhow = { workspace = true }
-fxhash = { workspace = true }
 js-sys = { version = "0.3", default-features = false }
+rustc-hash = { workspace = true }
 slab = { version = "0.4", default-features = false }
 smallvec = { workspace = true }
 tracing = { version = "0.1", default-features = false, optional = true }

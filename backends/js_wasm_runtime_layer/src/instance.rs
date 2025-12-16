@@ -1,8 +1,8 @@
 use alloc::{boxed::Box, collections::BTreeMap, string::String, vec::Vec};
 
 use anyhow::{bail, Context};
-use fxhash::FxHashMap;
 use js_sys::{JsString, Object, Reflect, WebAssembly};
+use rustc_hash::FxHashMap;
 use wasm_bindgen::{JsCast, JsValue};
 
 use wasm_runtime_layer::backend::{Export, Extern, Imports, WasmInstance};

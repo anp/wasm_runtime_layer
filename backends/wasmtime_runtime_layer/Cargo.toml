@@ -11,7 +11,7 @@ WebAssembly runtime compatibility interface implementation for Wasmtime.
 
 [dependencies]
 anyhow = { workspace = true }
-fxhash = { workspace = true }
+rustc-hash = { workspace = true }
 ref-cast = { workspace = true }
 smallvec = { workspace = true }
 wasm_runtime_layer = { workspace = true }

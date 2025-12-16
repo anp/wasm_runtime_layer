@@ -13,8 +13,8 @@ use core::{
 };
 
 use anyhow::{Error, Result};
-use fxhash::FxHashMap;
 use ref_cast::RefCast;
+use rustc_hash::FxHashMap;
 use smallvec::SmallVec;
 use wasm_runtime_layer::{
     backend::{

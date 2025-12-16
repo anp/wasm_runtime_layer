@@ -5,8 +5,8 @@ use alloc::{
 use core::fmt;
 
 use anyhow::Result;
-use fxhash::FxBuildHasher;
 use hashbrown::HashMap;
+use rustc_hash::FxBuildHasher;
 
 use crate::{
     ExportType, ExternType, FuncType, GlobalType, ImportType, MemoryType, TableType, ValueType,

@@ -85,9 +85,9 @@ use alloc::{
 use core::{any::Any, fmt};
 
 use anyhow::Result;
-use fxhash::FxBuildHasher;
 use hashbrown::HashMap;
 use ref_cast::RefCast;
+use rustc_hash::FxBuildHasher;
 use smallvec::SmallVec;
 
 use crate::backend::*;
